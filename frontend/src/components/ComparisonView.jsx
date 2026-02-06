@@ -90,7 +90,7 @@ function ComparisonView({ comparison, onInstant, onPool }) {
       <div>
 
         <h3 className="text-lg font-semibold text-purple-300 mb-3">
-          🚀 Available Pools
+           Available Pools
         </h3>
 
 
@@ -186,7 +186,7 @@ function ComparisonView({ comparison, onInstant, onPool }) {
           onClick={onInstant}
           className="flex-1 bg-blue-600 py-3 rounded-xl font-semibold hover:bg-blue-700 transition"
         >
-          ⚡ Execute Instantly
+           Execute Instantly
         </button>
 
 
@@ -201,7 +201,7 @@ function ComparisonView({ comparison, onInstant, onPool }) {
             }
           `}
         >
-          🚀 Join Selected Pool
+          Join Selected Pool
         </button>
 
       </div>

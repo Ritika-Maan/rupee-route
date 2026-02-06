@@ -17,7 +17,7 @@ function Landing({ onStart }) {
         onClick={onStart}
         className="px-8 py-3 bg-purple-600 hover:bg-purple-700 rounded-xl text-lg font-semibold transition"
       >
-        🚀 Start Optimizing
+         Start Optimizing
       </button>
 
       <p className="mt-6 text-sm text-gray-500">

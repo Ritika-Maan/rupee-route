@@ -34,7 +34,7 @@ function BatchWindow({ onExecute }) {
 
         <div>
           <h2 className="text-xl font-bold text-purple-400">
-            🚀 Active Batch Pool
+             Active Batch Pool
           </h2>
 
           <p className="text-sm text-gray-400">
@@ -108,7 +108,7 @@ function BatchWindow({ onExecute }) {
 
         {users < maxUsers
           ? "Waiting for more users..."
-          : "Batch ready 🚀"}
+          : "Batch ready "}
 
       </div>
 
