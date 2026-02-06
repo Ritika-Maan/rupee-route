@@ -37,24 +37,24 @@ Components:
 
 ## ✨ Key Features
 
-- INR to Crypto Optimization
-- Batch Buy Engine
-- Smart Route Selection
-- Non-Custodial Distribution
-- Transparent Fee Breakdown
-- Wallet Integration (MetaMask)
+- INR to Crypto Optimization  
+- Batch Buy Engine  
+- Smart Route Selection  
+- Non-Custodial Distribution  
+- Transparent Fee Breakdown  
+- Wallet Integration (MetaMask)  
 
 ---
 
 ## 🛠 Tech Stack
 
-- React.js
-- Tailwind CSS
-- Node.js / Flask
-- Solidity
-- Ethers.js
-- Ethereum Testnet
-- REST APIs
+- React.js  
+- Tailwind CSS  
+- Node.js / Flask  
+- Solidity  
+- Ethers.js  
+- Ethereum Testnet  
+- REST APIs  
 
 ---
 
@@ -68,12 +68,12 @@ Demo video and live prototype links will be added here.
 
 ### Prerequisites
 
-- Node.js
-- MetaMask
-- Git
+- Node.js  
+- MetaMask  
+- Git  
 
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/rupee-route.git
+git https://github.com/Ritika-Maan/rupee-route
 cd rupee-route
