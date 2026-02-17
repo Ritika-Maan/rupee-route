@@ -144,7 +144,7 @@ function App() {
           onClick={() => setScreen("landing")}
           className="text-xl font-bold text-purple-400 cursor-pointer"
         >
-          RupeeRoute
+          SmartRoute
         </h1>
 
         <span className="text-sm text-green-400">

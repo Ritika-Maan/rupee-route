@@ -5,7 +5,7 @@ function Landing({ onStart }) {
     <div className="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-white px-6">
 
       <h1 className="text-5xl font-bold text-purple-400 mb-4">
-        RupeeRoute
+        SmartRoute
       </h1>
 
       <p className="text-lg text-gray-300 mb-8 text-center max-w-xl">
