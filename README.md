@@ -1,8 +1,8 @@
-# RupeeRoute 🚀
+# SmartRoute 🚀
 
 Institutional-grade crypto execution platform for Indian retail investors.
 
-RupeeRoute optimizes how users buy cryptocurrency by combining smart routing, batch execution, and transparent fee modeling to minimize hidden costs.
+SmartRoute optimizes how users buy cryptocurrency by combining smart routing, batch execution, and transparent fee modeling to minimize hidden costs.
 
 ---
 
@@ -14,7 +14,7 @@ Indian retail crypto investors often overpay due to fragmented exchanges, hidden
 
 ## 💡 Solution
 
-RupeeRoute acts as a crypto clearing and routing layer that:
+SmartRoute acts as a crypto clearing and routing layer that:
 
 - Aggregates multiple buy requests
 - Executes bulk trades at optimized routes
